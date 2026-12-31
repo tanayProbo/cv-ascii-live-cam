@@ -1,12 +1,12 @@
 # cv-ascii-live-cam
 
-Real-time color or monochrome ASCII renderer with selectable character ramps.
+Spring-physics ASCII renderer scattered by hand motion or pointer.
 
 Live deployment: https://tanayprobo.github.io/cv-ascii-live-cam/
 
-## Web (Full-Window)
+## Web (Full-Window Interactive)
 
-Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`).
+Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`). Interact directly with webcam motion, mouse/touch clicks, drags, scroll wheel, and synthesized WebAudio.
 
 - `H`: Toggle HUD visibility
 - `Space`: Hold to compare raw input
@@ -35,7 +35,7 @@ python main.py --sim --save-frame output.png --max-frames 30
 CLI controls:
 
 - `p`: Cycle ramp
-- `m`: Monochrome toggle
+- `m`: Monochrome
 - `+`/`-`: Cell size
 - `f`: Toggle fullscreen
 - `s`: Save snapshot PNG
